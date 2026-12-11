@@ -5722,3 +5722,15 @@ canvas {
   }
 }
 
+
+/* News event media: keep the timeline concise and open photographs/video on demand. */
+.news-course-item .news-copy p { margin-bottom: 12px; }
+.news-course-item .news-copy > p:last-child { margin-bottom: 0; }
+.news-course-cover { align-self: start; min-height: 0; padding: 6px; background: #fff; }
+.news-course-cover img { width: 100%; height: auto; max-height: none; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 75%; }
+.news-event-details { grid-column: 1 / -1; min-width: 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.news-event-details summary { width: fit-content; color: var(--accent-strong); font-weight: 750; cursor: pointer; }
+.news-event-details summary:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 5px; }
+.news-event-details figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
+.news-event-video { max-width: 840px; margin: 24px 0 0; }
+.news-event-video video { display: block; width: 100%; aspect-ratio: 568 / 320; background: #10151b; }
