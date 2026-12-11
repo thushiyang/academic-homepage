@@ -1,17 +1,7 @@
-# Yang Shi Academic Homepage
+# AcademicHP — reviewed publishing repository
 
-This is a private local draft for a GitHub Pages academic homepage.
+Canonical workspace: `I:\00NUS_misc\AcademicHP`.
 
-## Local Preview
+Edit ../site-source/ first. Review and synchronize only corresponding files here. Beyond Academia source is ../external-projects/love-and-family/site-source/; reviewed module output lives in beyond-academia/.
 
-Open `index.html` directly in a browser.
-
-## Privacy Notes
-
-- The page includes `<meta name="robots" content="noindex, nofollow">` for private review.
-- Phone number and detailed street address from the CV are intentionally omitted.
-- Google Scholar, GitHub, and ORCID links are placeholders.
-
-## Before Publishing
-
-Replace placeholder profile links, review all selected publications, and decide whether to keep or remove the `noindex` meta tag.
+Assets follow assets/ASSET-STRUCTURE.md. Private project interfaces and recovery records stay outside this publishing repository. Validate from the workspace root with `python -B tools/check_project_structure.py` before publishing.
