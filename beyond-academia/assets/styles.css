@@ -357,6 +357,15 @@ html[lang="zh-CN"] .privacy-panel li { word-break: auto-phrase; }
 footer { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 30px; padding: 34px clamp(24px, 7vw, 118px); color: #dce2dc; background: #09151c; border-top: 1px solid rgba(240,203,117,0.28); } footer strong, footer div span { display: block; } footer div span, footer p { color: #8fa09f; font-size: 0.78rem; } footer p { margin: 0; } footer a { color: var(--gold-bright); text-decoration: none; }.legal-note { display: block; max-width: 880px; margin-top: 12px; color: #667878; font: 400 0.62rem/1.45 Arial,sans-serif; }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.65s ease, transform 0.65s ease; }.reveal.is-visible { opacity: 1; transform: none; }
 
+/* Keep all navigation and the return link reachable in Codex side panels. */
+@media (min-width: 981px) and (max-width: 1400px) {
+  .site-header { flex-wrap: wrap; gap: 12px 20px; }
+  .site-header .brand { margin-right: auto; }
+  .site-header nav { order: 3; flex: 0 0 100%; min-width: 0; margin-left: 0; flex-wrap: wrap; gap: 8px 20px; }
+  section { scroll-margin-top: 128px; }
+  .window-caption { width: min(620px, 42%); }
+}
+
 @media (min-width: 981px) and (max-width: 1200px) {
   .homecoming-section, .about-section { grid-template-columns: 1fr; }
   .homecoming-art { min-height: 500px; }
